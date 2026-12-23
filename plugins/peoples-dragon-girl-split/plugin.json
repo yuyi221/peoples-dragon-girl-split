@@ -1,30 +1,32 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "peoples-dragon-girl-split",
-  "version": "1.1.0",
-  "description": "This Windows companion checks launcher files, the separate Foo&Friends installation, the local port and proxy conflicts. It does not connect to a VPN, install software or test the exit region.",
-  "author": {
-    "name": "yuyi221"
-  },
-  "extensions": {
-    "com.openai": {
-      "requires_local_executor": true,
-      "interface": {
-        "displayName": "人民的龙娘 · 分流助手",
-        "shortDescription": "检查分流版客户端、端口和启动文件",
-        "longDescription": "本插件为 Windows 分流版提供只读检查。核对启动文件和另装的 Foo&Friends，检查本地端口及系统代理冲突。它不会安装客户端、连接 VPN 或探测出口。 需要单独解压对应的 Windows 启动器。仅在你指定的目录和本机进行检查，不上传文件。\n\nThis Windows companion checks launcher files, the separate Foo&Friends installation, the local port and proxy conflicts. It does not connect to a VPN, install software or test the exit region. The Windows launcher is a separate download. Inspection stays on your device.\n\nWindows 启动器简介 · About the separate launcher\n\n想让 ChatGPT 走新加坡节点，同时让浏览器、游戏和下载工具沿用原来的连接？《人民的龙娘》VPN 分流版为 Windows 版 ChatGPT 提供独立的分流入口，也保留了「银月星庭」的完整主题。\n\n请另装官方 Foo&Friends 1.1.2 Build 1，用自己的账号登录，选择新加坡节点，开启静默模式，关闭系统代理、TUN、启动后自动连接和 Windows 自动配置脚本。以后启动时会复用或打开本机客户端。启动器会检查本机 7890 端口是否由 fnfCore 监听，再经该端口查询出口地区。\n\n只有确认出口为新加坡，启动器才会把代理参数传给新开的 ChatGPT 及其子进程。如果端口被其他程序占用、出口地区不符或暂时无法确认，启动器会停下来说明原因，不会悄悄切换到普通线路。你可以检查节点后再试，其他应用的代理设置保持原样。\n\n开场动画《迎你回家的瞬间》里，银发龙娘在月下等你。写作、查资料时，打开右侧预览，两幅立绘就会淡出。完全退出 ChatGPT 后，《风掠成沙》为这次对话收尾。Foo&Friends 是否继续运行，由你决定。\n\nWant ChatGPT to connect through Singapore while your browser, games and downloads keep using their usual network settings? The People's Dragon Girl brings application-level split tunneling to a dedicated launcher for ChatGPT on Windows. Open the launcher to check the route and step into Silver Moon Court, the same moonlit setting featured in the Standard Edition.\n\nInstall the official Windows x64 release of Foo&Friends 1.1.2 Build 1 separately. Sign in with your own account, select a Singapore node and enable silent mode. Set the mixed port to 7890, and turn off the system proxy, TUN and automatic connection on startup. The automatic configuration script in Windows must also be off. No account or subscription is included.\n\nOn subsequent launches, the launcher reuses Foo&Friends if it’s already running. Otherwise, it starts your installed copy. Before opening ChatGPT, it checks that fnfCore is listening on local port 7890, then sends a request through that port to chatgpt.com to verify the exit region.\n\nOnly a confirmed Singapore exit lets the launch proceed. The launcher passes the proxy settings to the new ChatGPT process and its child processes, leaving other applications alone. If another program is using the port, the exit is in a different region or the check times out, you’ll see an explanation. You can review your node selection and try again. The launcher never silently retries over your regular connection.\n\nThe opening film, Welcome Home, introduces your silver-haired companion. She sits in the moonlight on one side of your conversation and reads on the other. Both portraits fade away when you open the preview pane, giving your files and images room on the screen. Fully quit ChatGPT and Scattered on the Wind closes the scene. If you simply minimize the window to the system tray, the farewell waits until you return and quit. Whether Foo&Friends stays open afterward is up to you.",
-        "developerName": "yuyi221",
-        "category": "Productivity",
-        "capabilities": [],
-        "defaultPrompt": [
-          "检查分流版安装和端口状态",
-          "解释新加坡出口检查失败的原因",
-          "Show me how to set up the official client."
-        ],
-        "brandColor": "#3E467D",
-        "composerIcon": "./assets/icon.png",
-        "logo": "./assets/icon.png"
-      }
-    }
-  }
+    "$schema":  "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+    "name":  "peoples-dragon-girl-split",
+    "version":  "1.2.0",
+    "description":  "Read-only Windows diagnostics for the Dragon Girl desktop pet, wallpaper and animations. I also check the separate Foo\u0026Friends installation, port 7890 and system proxy conflicts. I never connect to a VPN or test your exit region.",
+    "author":  {
+                   "name":  "yuyi221"
+               },
+    "extensions":  {
+                       "com.openai":  {
+                                          "requires_local_executor":  true,
+                                          "interface":  {
+                                                            "displayName":  "人民的龙娘 · 分流助手",
+                                                            "shortDescription":  "检查桌宠、分流设置和本机客户端",
+                                                            "longDescription":  "主人，找不到我了？选好已解压的 Windows 启动器文件夹，我就能检查桌宠文件、启动开关和大小。我还会检查另装的 Foo\u0026Friends、7890 端口和系统代理冲突。只在本机检查，不连接 VPN，也不验证实际出口。\n\nCan’t find me? Choose the extracted Windows launcher folder. I’ll check the desktop pet files, startup preference and size. I also check the separate Foo\u0026Friends installation, port 7890 and system proxy conflicts. I never connect to a VPN or test your exit region.\n\n这是只读检查助手。桌宠、壁纸和动画在单独下载的 Windows 启动器里。\nThis is a read-only helper. The desktop pet, wallpaper and animations come with the separate Windows launcher.",
+                                                            "developerName":  "yuyi221",
+                                                            "category":  "Productivity",
+                                                            "capabilities":  [
+
+                                                                             ],
+                                                            "defaultPrompt":  [
+                                                                                  "帮我看看龙娘桌宠为什么没有出现",
+                                                                                  "解释新加坡出口检查失败的原因",
+                                                                                  "Show me how to set up the official client."
+                                                                              ],
+                                                            "brandColor":  "#3E467D",
+                                                            "composerIcon":  "./assets/icon.png",
+                                                            "logo":  "./assets/icon.png"
+                                                        }
+                                      }
+                   }
 }
