@@ -1,0 +1,20 @@
+{
+  "name": "peoples-dragon-girl-split-market",
+  "interface": {
+    "displayName": "人民的龙娘 · 分流助手"
+  },
+  "plugins": [
+    {
+      "name": "peoples-dragon-girl-split",
+      "source": {
+        "source": "local",
+        "path": "./plugins/peoples-dragon-girl-split"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
